@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Muhammad Hassan Portfolio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+
+
+<style>
+
+/*======================================
+//--//-->   ABOUT
+======================================*/
+
+.about-mf .box-shadow-full {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+/* Make image nicely responsive */
+.rounded-img {
+border-radius: 20px;
+border: 4px solid #ffc107;
+padding: 4px;
+}
+.hero-img {
+max-width: 100%;
+height: auto;
+}
+
+
+/* Add spacing on top */
+#home-section {
+padding-top: 80px;
+}
+
+
+/* Color for typing text */
+#typing-animation {
+color: #ffc107;
+font-weight: 600;
+}
+
+
+/* Center text on mobile */
+@media (max-width: 767px) {
+#home-section .text {
+text-align: center;
+margin-top: 20px;
+}
+}
+
+.about-mf .about-img {
+  margin-bottom: 2rem;
+}
+
+.about-mf .about-img img {
+  margin-left: 10px;
+}
+
+
+.skill-mf .progress {
+  /* background-color: #cde1f8; */
+  margin: .5rem 0 1.2rem 0;
+  border-radius: 0;
+  height: .7rem;
+}
+
+.skill-mf .progress .progress-bar {
+  height: .7rem;
+  background-color: #ffbd39;
+}
+
+
+/* Animation styles */
+#typing-animation {
+  position: relative;
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(20, end) infinite;
+}
+
+#typing-animation:before {
+  content: "";
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #ccc;
+  animation: typing-cursor 0.5s ease-in-out infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes typing-cursor {
+  from {
+    width: 5px;
+  }
+  to {
+    width: 0;
+  }
+}
+
+
+/* project image zoom effect */
+
+.zoom-effect {
+  overflow: hidden;
+  transition: transform 0.3s ease-out;
+}
+
+.zoom-effect:hover {
+  transform: scale(1.1);
+}
+
+</style>
+
+
+  </head>
+  <body data-spy="scroll" data-target=".site-navbar-target" style="background-color: #0f0707;overflow-x: hidden;" data-offset="300">
+	  
+	  
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+	    <div class="container py-1 ">
+	      <a class="navbar-brand" href="index.html">Hassan</a>
+	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" class="color-white" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav nav ml-auto">
+	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
+	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+
+    <!-- Revised Hero Section: Using <img> instead of background-image -->
+<section id="home-section" class="hero mt-5">
+  <div class="container">
+    <div class="row d-flex align-items-center flex-column flex-md-row">
+
+      <!-- Image Column (Top on small, Right on md+) -->
+      <div class="col-12 col-md-6 order-1 order-md-2 text-center ">
+        <img src="images/hassan.png" alt="Muhammad Hassan" class="img-fluid hero-img " />
+      </div>
+
+      <!-- Text Column (Bottom on small, Left on md+) -->
+      <div class="col-12 col-md-6 order-2 order-md-1 d-flex align-items-center">
+        <div class="text-start mt-4">
+          <span class="subheading">Hello!</span>
+          <h1 class="mb-4 text-start ">I'm <span>Muhammad Hassan</span></h1>
+          <span id="typing-animation"></span>
+
+          <script>
+            const typingAnimationElement = document.getElementById('typing-animation');
+
+            const typingTexts = [
+              "Frontend Developer      ",
+              "HTML5 Expert      ",
+              "CSS3 Designer     ",
+              "Bootstrap Specialist    ",
+              "Tailwind Specialist    ",
+              "Next.js Developer      ",
+              "React.js Developer     ",
+              "Youtube Automation    "
+            ];
+
+            function playTypingAnimation(text) {
+              for (let i = 0; i < text.length; i++) {
+                setTimeout(() => {
+                  typingAnimationElement.textContent += text[i];
+                }, i * 200);
+              }
+
+              setTimeout(() => {
+                typingAnimationElement.textContent = '';
+                playTypingAnimation(
+                  typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]
+                );
+              }, text.length * 200);
+            }
+
+            playTypingAnimation(typingTexts[0]);
+          </script>
+
+          <br /><br />
+          <p><a href="https://github.com/muhammad-hassan-codes" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+/* Make image nicely responsive */
+.hero-img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Add spacing on top */
+#home-section {
+  padding-top: 80px;
+}
+
+/* Color for typing text */
+#typing-animation {
+  color: #ffc107;
+  font-weight: 600;
+}
+
+/* Center text on mobile */
+@media (max-width: 767px) {
+  #home-section .text {
+    text-align: center;
+    margin-top: 20px;
+  }
+}
+</style>
+
+
+    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
+    	<div class="container">
+			<div class="row">
+				<div class="row d-flex align-items-center">
+				<!-- <div class="row d-flex"> -->
+					
+					<div class=" px-5 md:px-1  pl-lg-5 pb-5">
+						<div class="row justify-content-start pb-3">
+							<div class=" heading-section ftco-animate">
+								
+								<h2 class="mb-4">About Me</h2>
+								
+								<p>
+<p>
+  I’m <b>Muhammad Hassan</b>, a passionate <b>Frontend Web Developer</b> skilled in 
+  <b>HTML5</b>, <b>CSS3</b>, <b>Bootstrap</b>, <b>React.js</b>, and <b>Next.js</b>. 
+  I completed my internship at <b>Alright Tech</b>, where I worked closely with senior developers, 
+  improving my coding logic, understanding modern frameworks, and learning the importance of 
+  clean, efficient code. That experience strengthened my technical foundation and deepened 
+  my love for frontend development. 
+</p>
+
+<p>
+  Motivated by this experience, I now aim to pursue <b>international studies</b> to gain 
+  advanced knowledge, global exposure, and professional growth. My goal is to become a 
+  highly skilled developer capable of creating <b>innovative</b> and <b>user-focused digital solutions</b> 
+  that contribute to the future of technology.
+</p>
+
+										<ul class="about-info mt-4 px-md-0 px-2">
+									<li class="d-flex"><span>Profile:</span> <span>Frontend Web Developer &amp; UI/UX Enthusiast</span></li>
+									<li class="d-flex"><span>Domain:</span> <span>Web Development, UI/UX Design  &amp; Digital Automation</span></li>
+									<li class="d-flex"><span>Education:</span> <span>Intermediate in Pre-Engineering <br /> (Pursuing global opportunities in Computer Science)</span></li>
+									<li class="d-flex"><span>Language:</span> <span>English, Urdu</span></li>
+									<li class="d-flex"><span>Frontend Tools:</span> <span>HTML5, CSS3, Bootstrap, Tailwind, React.js &amp; Next.js </span></li>
+									<li class="d-flex"><span>Other Skills:</span> <span>JavaScript, Git & GitHub, API Integration, YouTube Automation &amp;  Responsive Web Design</span></li>
+									<li class="d-flex"><span>Interest:</span> <span>Exploring new technologies, Continuous learning, Teaching, and Building creative digital solutions</span></li>
+									
+								</ul>
+							</div>
+						</div>
+
+
+						<div class="counter-wrap ftco-animate d-flex mt-md-3">
+							<div class="text">
+								<p class="mb-4">
+									<span class="number" data-number="15">0</span> <span>+</span>
+									<span>&nbsp; Projects completed</span>
+								</p>
+								<p><a href="https://www.linkedin.com/in/rishabhnmishra/" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+    </section>
+
+
+
+	
+    <section class="ftco-section ftco-no-pb" id="resume-section">
+    	<div class="container">
+    		<div class="row justify-content-center pb-5">
+          <div class="col-md-10 heading-section text-start text-md-start text-lg-center ftco-animate">
+            <h2 class="mb-4">Resume</h2>
+       <p>
+  Passionate <b>Frontend Web Developer</b> skilled in <b>HTML5</b>, <b>CSS3</b>, <b>Bootstrap</b>, 
+  <b>React.js</b>, and <b>Next.js</b>. Completed an internship at <b>Alright Tech</b>, 
+  collaborating with senior developers on real-world projects and enhancing coding logic, 
+  UI design, and performance optimization. Dedicated to creating clean, responsive, and 
+  user-friendly web applications. Currently <b>aiming to study Computer Science abroad</b> 
+  to deepen technical expertise and explore innovative global web solutions.
+</p>
+		</div>
+        </div>
+
+		<div class="row">
+			<h1 class="big-4">Experience</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+<div class="row">
+  <div class="col-md-6">
+    <div class="resume-wrap ftco-animate">
+      <span class="date">Dec 2023 – May 2024</span>
+      <h2>Frontend Developer Intern</h2>
+      <span class="position">Alright Tech (SMC-Pvt.) Ltd., Islamabad</span>
+      <p class="mt-4">Alright Tech is a software company specializing in innovative web solutions and modern UI development.
+        <ul>
+          <li>Collaborated with senior developers on live frontend projects and improved coding logic and UI design practices.</li>
+          <li>Developed responsive web interfaces using <b>HTML5</b>, <b>CSS3</b>, <b>Bootstrap</b>, <b>JavaScript</b>, and <b>GitHub</b>.</li>
+          <li>Contributed to performance optimization, layout structure, and cross-browser compatibility.</li>
+          <li>Enhanced teamwork, problem-solving, and version control skills through daily collaboration.</li>
+        </ul>
+      </p>
+    </div>
+  </div>
+
+  <div class="col-md-6">
+    <div class="resume-wrap ftco-animate">
+      <span class="date">Jun 2024 – Present</span>
+      <h2>Frontend Developer (Freelance & Personal Projects)</h2>
+      <span class="position">Independent</span>
+      <p class="mt-4">Worked independently on several real-world web projects to expand frontend expertise and creative problem-solving.
+        <ul>
+          <li>Built and deployed projects including <b></b>, <b>Personal Portfolio</b> an <b>Movie Website</b>, a <b>Shinwrai Media Digital Marketing</b>  and <b>HassanBlog Website</b>.</li>
+          <li>Utilized <b>React.js</b>, <b>Next.js</b>, <b>Bootstrap</b>, and <b>Postman</b> for modern UI creation and API testing.</li>
+          <li>Focused on responsive design, performance optimization, and user experience enhancement.</li>
+          <li>Gained practical understanding</li>
+        </ul>
+      </p>
+    </div>
+  </div>
+</div>
+
+		<br>
+		<br>
+
+		<div class="row text-start md:text-center">
+			<h1 class="big-4">Education</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+			<div class="row">
+    			<div class="col-md-6">
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">2020 – 2022</span>
+    					<h2>Intermediate in Pre-Engineering</h2>
+    					<span class="position">Punjab Group of Colleges, Dera Ghazi Khan</span>
+    					<p class="mt-4"> Grade: A (892 / 1100)</p>
+    				</div>
+    			</div>
+
+    			<div class="col-md-6">
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">2018 – 2020</span>
+    					<h2>Matriculation in Science</h2>
+    					<span class="position">Govt. High School Kot Chutta</span>
+    					<p class="mt-4">Grade: A+ (993 / 1100)</p>
+    				</div>
+				</div>
+    		</div>
+
+    		<div class="row justify-content-center mt-5">
+    			<div class="col-md-6 text-center ftco-animate">
+    				<p><a href="https://github.com/muhammad-hassan-codes/muhammad-hassan-resume/blob/main/Muhammad%20Hassan.pdf" class="btn btn-primary py-4 px-5">Download CV</a></p>
+    			</div>
+    		</div>
+    	</div>
+    </section>
+
+   
+
+   <section class="ftco-section" id="project-section">
+  <div class="container">
+    <div class="row justify-content-center mb-5 pb-5">
+      <div class="col-md-7 heading-section text-start text-md-start text-lg-center ftco-animate">
+        <h2 class="mb-4">Projects</h2>
+        <p>Below are my recent frontend development projects built with React and Next.js.</p>
+      </div>
+    </div>
+
+    <div class="row d-flex">
+      <!-- Hassan Blog -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="https://nimble-monstera-e2349b.netlify.app/" class="block-20 zoom-effect" style="background-image: url('images/blog.jpeg');">
+          </a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="https://nimble-monstera-e2349b.netlify.app/">Hassan Blog</a></h3>
+            <p>A dynamic blog website built with Next.js, featuring modern UI, responsive design, and organized article layout for smooth reading experience.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Movie Website -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="https://unique-sable-ecc25a.netlify.app/" class="block-20 zoom-effect" style="background-image: url('images/movie.jpeg');">
+          </a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="https://unique-sable-ecc25a.netlify.app/">Movie Website</a></h3>
+            <p>A React-based movie website that fetches real-time data from an API to display trending and latest films with details, ratings, and categories.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shinwari Media -->
+      <div class="col-md-4 d-flex ftco-animate">
+        <div class="blog-entry justify-content-end">
+          <a href="https://marketing1-iota.vercel.app/" class="block-20 zoom-effect" style="background-image: url('images/shinwari.jpeg');">
+          </a>
+          <div class="text mt-3 float-right d-block">
+            <h3 class="heading"><a href="https://marketing1-iota.vercel.app/">Shinwari Media</a></h3>
+         <p>A digital marketing agency website built using React.js, featuring a professional yellow-themed design and fully responsive sections for a modern user experience</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+      <div class="container">
+		<div class="row d-md-flex align-items-start ">
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="5">0</strong>
+                <span>Certificates & Achievements</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="15">0</strong>
+                <span>Completed Projects</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="1">1</strong>
+                <span>Internship (Alright Tech)</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="5">5+</strong>
+                <span>Personal Web Experiments</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+	
+	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+			<!-- <div class="container"> -->
+				<div class="row justify-content-center">
+					<div class="col-md-7 ftco-animate text-center">
+						<h2>More projects on<span> Github  </span> </h2>
+						<div class="heading"> <h4> I love to solve business problems &amp; uncover hidden data stories </h4>
+						<br>
+						<p><a href="https://github.com/muhammad-hassan-codes" class="btn btn-primary py-3 px-5">GitHub</a></p>
+						</div>
+					</div>
+				</div>
+			<!-- </div> -->
+		</div>
+	</section>
+
+
+
+<section class="ftco-section contact-section ftco-no-pb " id="contact-section">
+  <div class="container">
+    <div class="row justify-content-center mb-5 pb-3">
+      <div class="col-md-7 heading-section text-start text-md-start text-lg-center ftco-animate">
+        <h2 class="mb-4">Contact Me</h2>
+        <p>Below are the details to reach out to me!</p>
+      </div>
+    </div>
+
+    <div class="row d-flex contact-info mb-5">
+      <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+        <div class="align-self-stretch box p-4 text-center">
+          <div class="icon d-flex align-items-center justify-content-center">
+            <span class="icon-map-signs"></span>
+          </div>
+          <h3 class="mb-4">Address</h3>
+          <p>Chak Shahzad, Islamabad, Pakistan</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+        <div class="align-self-stretch box p-4 text-center">
+          <div class="icon d-flex align-items-center justify-content-center">
+            <span class="icon-phone2"></span>
+          </div>
+          <h3 class="mb-4">Contact Number</h3>
+          <p><a href="tel://+923330986059">+92 333 0986059</a></p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3  d-flex ftco-animate">
+        <div class="align-self-stretch  box p-4">
+          <div class="icon d-flex align-items-center justify-content-center">
+            <span class="icon-paper-plane"></span>
+          </div>
+          <h3 class="mb-4 text-center">Email Address</h3>
+          <p class="text-start"><a href="mailto:muhammadhassan.dev24@gmail.com">muhammadhassan.dev24@gmail..</a></p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+        <div class="align-self-stretch box p-4 text-center">
+          <div class="icon d-flex align-items-center justify-content-center">
+            <span class="icon-globe"></span>
+          </div>
+          <h3 class="mb-4">Download Resume</h3>
+          <p><a href="https://github.com/muhammad-hassan-codes/muhammad-hassan-resume/blob/main/Muhammad%20Hassan.pdf">Resume Link</a></p>
+        </div>
+      </div>
+
+      <div class="container">
+        <br><br>
+        <div class="row justify-content-center">
+          <div class="col-md-7 ftco-animate text-center">
+            <h2>Have a <span>Question?</span>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSekKCmi5b5-C7VVbvnxYxjNONxRPJQYMqdC4SYlDDPOdk5DPw/viewform?usp=publish-editor" class="btn btn-primary py-3 px-5">Click Here</a>
+            </h2>
+          </div>
+        </div>
+        <br>
+    <ul class="ftco-footer-social list-unstyled d-flex flex-wrap justify-content-center align-items-center mb-0">
+  <li class="ftco-animate normal-txt me-3 mb-2">Find me on</li>
+  <li class="ftco-animate mb-2">
+    <a href="https://www.youtube.com/@USACars-c6k" target="_blank"><span class="icon-youtube"></span></a>
+  </li>
+  <li class="ftco-animate mb-2">
+    <a href="https://www.linkedin.com/in/muhammad-hassan-06075a397" target="_blank"><span class="icon-linkedin"></span></a>
+  </li>
+  <li class="ftco-animate mb-2">
+    <a href="https://github.com/muhammad-hassan-codes" target="_blank"><span class="icon-github"></span></a>
+  </li>
+  <li class="ftco-animate mb-2">
+    <a href="#" target="_blank"><span class="icon-facebook"></span></a>
+  </li>
+  <li class="ftco-animate mb-2">
+    <a href="#" target="_blank"><span class="icon-instagram"></span></a>
+  </li>
+</ul>
+
+        <br>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+ 
+	
+    <footer class="ftco-footer ftco-section">
+		<div class="container">
+		  <div class="row">
+			<div class="col-md-12 text-center">
+  
+			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+			</div>
+		  </div>
+		</div>
+	  </footer>
+
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  
+  <script src="js/main.js"></script>
+    
+  </body>
+</html>
